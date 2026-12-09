@@ -54,7 +54,21 @@ h1 {
 
 .language [aria-current] { color: var(--ink); font-weight: 600; }
 
-.role { margin-top: .65rem; color: var(--secondary); }
+.profile-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 1rem;
+  margin-top: .65rem;
+}
+
+.profile-photo {
+  display: block;
+  width: clamp(4.25rem, 14vw, 5.5rem);
+  height: auto;
+}
+
+.role { color: var(--secondary); }
 
 section { margin-top: 2.25rem; }
 
