@@ -163,6 +163,8 @@ h2 {
 
 h3 { font-size: 1.05rem; font-weight: 670; }
 
+.research-intro { max-width: 74ch; margin-bottom: 1rem; }
+
 .research-list, .record-list { padding: 0; list-style: none; }
 .research-list li + li { margin-top: 1rem; }
 .research-list p { max-width: 74ch; margin-top: .3rem; color: var(--secondary); }
@@ -281,6 +283,7 @@ section .links { margin-top: .35rem; }
   h3, .paper h3 { font-size: 9.7pt; }
   main > section, main > section:last-child { padding: 8pt 0; }
   #experience { break-before: page; border-top: 0; padding-top: 0; }
+  .research-intro { max-width: none; margin-bottom: 4pt; }
   .research-list { display: block; }
   .research-list li + li { padding: 0; margin-top: 3pt; border: 0; }
   .research-list h3, .research-list p { display: inline; }

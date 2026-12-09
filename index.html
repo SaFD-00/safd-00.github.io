@@ -18,7 +18,7 @@
   <meta name="twitter:card" content="summary">
   <meta name="theme-color" content="#f6f8fb">
   <link rel="icon" href="./img/favicon.png" type="image/png">
-  <link rel="stylesheet" href="./site.css?v=20261209b">
+  <link rel="stylesheet" href="./site.css?v=20261209c">
   <script src="./site.js" defer></script>
 </head>
 <body>
@@ -60,18 +60,15 @@
 
     <section id="research" aria-labelledby="research-title">
       <h2 id="research-title">Research</h2>
+      <p class="research-intro">I study how mobile agents learn to use unfamiliar apps. This work has led me to explore how apps and operating systems can support reliable collaboration between people and agents.</p>
       <ul class="research-list">
         <li>
           <h3>UI understanding and adaptive memory</h3>
-          <p>How can an agent recognize functional pages in an unfamiliar app, learn from exploration, and reuse what it learns in new tasks? I’m interested in cold-start automation, generalization, and reproducible evaluation.</p>
+          <p>I study how agents recognize what they can do on a screen, learn reusable actions through exploration, and apply what they learn to new tasks. For example, an agent could discover how to archive a note in an unfamiliar app and reuse that knowledge to organize other notes. I also work on evaluating mobile agents when there are multiple valid ways to complete a task.</p>
         </li>
         <li>
-          <h3>Dual-interface applications</h3>
-          <p>I’m interested in app runtimes where a human-facing GUI and structured agent tools invoke the same application operations, with explicit preconditions, effects, and permissions.</p>
-        </li>
-        <li>
-          <h3>Reliable execution across devices</h3>
-          <p>I’m interested in agent identities, task-scoped permissions, and checking action effects. I also want to explore how agents can retain useful task context across devices and share state on-device while selectively removing sensitive information from model context.</p>
+          <h3>Human–agent co-native computing</h3>
+          <p>The same example raises a design question: can the app’s Archive button and a structured agent tool invoke the same operation on shared app state? I’m interested in defining what each operation requires and changes, and in OS mechanisms that grant agents task-scoped permissions and check expected effects before execution. Longer term, I’m interested in continuing tasks across devices and sharing state among on-device agents while protecting sensitive context.</p>
         </li>
       </ul>
     </section>
