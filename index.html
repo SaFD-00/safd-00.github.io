@@ -4,52 +4,107 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Seungwoo Baek</title>
-  <meta name="description" content="Research interests in human–agent co-native computing, dual-interface applications, and reliable agent execution across devices.">
+  <meta name="description" content="Seungwoo Baek, M.S. student at Sungkyunkwan University. Research interests include OS agents, adaptive app memory, and human–agent co-native computing.">
   <link rel="canonical" href="https://safd-00.github.io/">
   <link rel="alternate" hreflang="en" href="https://safd-00.github.io/">
   <link rel="alternate" hreflang="ko" href="https://safd-00.github.io/ko/">
   <link rel="alternate" hreflang="x-default" href="https://safd-00.github.io/">
   <meta property="og:title" content="Seungwoo Baek">
-  <meta property="og:description" content="Research interests in human–agent co-native computing, dual-interface applications, and reliable agent execution across devices.">
+  <meta property="og:description" content="Seungwoo Baek, M.S. student at Sungkyunkwan University. Research interests include OS agents, adaptive app memory, and human–agent co-native computing.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://safd-00.github.io/">
   <meta property="og:locale" content="en_US">
   <meta property="og:image" content="https://safd-00.github.io/img/ID-photo.jpg">
   <meta name="twitter:card" content="summary">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#f6f8fb">
   <link rel="icon" href="./img/favicon.png" type="image/png">
-  <link rel="stylesheet" href="./site.css">
+  <link rel="stylesheet" href="./site.css?v=20261209">
   <script src="./site.js" defer></script>
 </head>
 <body>
-  <main id="main">
-    <header class="profile">
-      <div class="profile-top">
-        <h1>Seungwoo Baek</h1>
-        <nav class="language" aria-label="Language">
-          <span lang="en" aria-current="page">EN</span>
-          <span aria-hidden="true">/</span>
-          <a lang="ko" hreflang="ko" href="./ko/" data-language-switch>한국어</a>
-        </nav>
-      </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-bar page-width">
+      <a class="site-name" href="./">Seungwoo Baek</a>
+      <nav class="section-nav" aria-label="On this page">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#awards">Awards</a>
+      </nav>
+      <nav class="language" aria-label="Language">
+        <span lang="en" aria-current="page">EN</span>
+        <span aria-hidden="true">/</span>
+        <a lang="ko" hreflang="ko" href="./ko/" data-language-switch>한국어</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-width" id="main" tabindex="-1">
+    <header class="profile" id="about">
       <div class="profile-details">
-        <div>
+        <div class="profile-heading">
+          <h1>Seungwoo Baek</h1>
           <p class="role">M.S. student in Artificial Intelligence · Sungkyunkwan University</p>
-          <p class="links" id="contact">
+        </div>
+        <p class="lead">I study how operating-system agents can understand unfamiliar interfaces, build reusable memory through exploration, and carry that knowledge into new tasks.</p>
+        <p class="intro">I’m a member of <a href="https://sites.google.com/view/fclab-skku">FCLab</a> and am also interested in <strong>human–agent co-native computing</strong>: how applications, operating systems, and models can be designed together so people and autonomous agents can safely share apps and data across devices.</p>
+        <div class="profile-actions" id="contact">
+          <a class="cv-link" href="./seungwoo-baek-cv.pdf" download>CV (PDF)</a>
+          <div class="links">
             <a href="mailto:bsw8369@g.skku.edu">bsw8369@g.skku.edu</a>
             <a href="https://www.linkedin.com/in/name-seungwoo-baek/">LinkedIn</a>
             <a href="https://github.com/SaFD-00">GitHub</a>
-          </p>
+            <a class="print-website" href="https://safd-00.github.io">safd-00.github.io</a>
+          </div>
         </div>
-        <img class="profile-photo" src="./img/ID-photo.jpg" alt="Seungwoo Baek" width="591" height="805">
       </div>
+      <img class="profile-photo" src="./img/ID-photo.jpg" alt="Seungwoo Baek" width="591" height="805">
     </header>
 
-    <section id="about" aria-labelledby="about-title">
-      <h2 id="about-title">About</h2>
-      <p>I'm an M.S. student in Artificial Intelligence at Sungkyunkwan University and a member of <a href="https://sites.google.com/view/fclab-skku">FCLab</a>. My research interests center on <strong>human–agent co-native computing</strong>, where people and autonomous AI agents share apps and data across devices. I'm interested in designing applications, operating systems, and AI models together to make that collaboration reliable, secure, and efficient.</p>
-      <p>I'm especially interested in apps that pair human-facing GUIs with structured tools that make the effects of each action explicit, and in how agents can carry task context from one device to another. Related interests include OS-level identities and task-scoped permissions for agents, selective removal of sensitive model context, and shared-state collaboration among on-device agents.</p>
-      <p class="topics">OS Agents · Adaptive Memory · Reliable Execution · Agent Middleware · UI Understanding · Cold-Start Automation</p>
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <ul class="research-list">
+        <li>
+          <h3>UI understanding and adaptive memory</h3>
+          <p>How can an agent recognize functional pages in an unfamiliar app, learn from exploration, and reuse what it learns in new tasks? I’m interested in cold-start automation, generalization, and reproducible evaluation.</p>
+        </li>
+        <li>
+          <h3>Dual-interface applications</h3>
+          <p>I’m interested in app runtimes where a human-facing GUI and structured agent tools invoke the same application operations, with explicit preconditions, effects, and permissions.</p>
+        </li>
+        <li>
+          <h3>Reliable execution across devices</h3>
+          <p>I’m interested in agent identities, task-scoped permissions, and checking action effects. I also want to explore how agents can retain useful task context across devices and share state on-device while selectively removing sensitive information from model context.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <article class="paper">
+        <h3 lang="en">Modular and Multi-Path-Aware Offline Benchmarking for Mobile GUI Agents</h3>
+        <p lang="en">Youngmin Im, Byeongung Jo, Jaeyoung Wi, <strong>Seungwoo Baek</strong>, Tae Hoon Min, Joo Hyung Lee, Sangeun Oh, Insik Shin, and Sunjae Lee</p>
+        <p class="meta"><a href="https://iui.acm.org/2027/">ACM IUI 2027 · Accepted</a> · Helsinki, Finland · February 8–11, 2027</p>
+        <p class="meta">DOI 10.1145/3817122.3872777 · ISBN 979-8-4007-2765-8</p>
+        <p class="paper-summary">MobiBench evaluates mobile GUI agents offline, allowing multiple valid action paths and measuring the contributions of individual agent components.</p>
+        <p class="links">
+          <a href="https://arxiv.org/abs/2512.12634">arXiv preprint</a>
+          <a href="https://github.com/fclab-skku/Mobi-Bench">MobiBench code</a>
+        </p>
+      </article>
+      <article class="paper">
+        <h3 lang="en">CIPHER: Counterfeit Image Pattern High-Level Examination via Representation for GAN and Diffusion Discriminator Learning</h3>
+        <p lang="en">Kyeonghun Kim, Youngung Han, Seoyoung Ju, Yeonju Jean, Yoohyun Kim, Minseo Choi, Suyeon Lim, Kyungtae Park, <strong>Seungwoo Baek</strong>, Sieun Hyeon, Nam-Joon Kim, and Hyuk-Jae Lee</p>
+        <p class="meta">IEEE/IEIE ICCE-Asia 2025</p>
+        <p class="paper-summary">Detects synthetic faces by reusing discriminators trained for image generation.</p>
+        <p class="links">
+          <a href="https://ieeexplore.ieee.org/document/11263770">IEEE Xplore</a>
+          <a href="https://arxiv.org/abs/2603.29356">arXiv</a>
+        </p>
+      </article>
     </section>
 
     <section id="education" aria-labelledby="education-title">
@@ -80,7 +135,7 @@
           <div>
             <h3><a href="https://sites.google.com/view/fclab-skku">FCLab</a></h3>
             <p>Sungkyunkwan University</p>
-            <p>Research on mobile and operating-system agents, including GUI understanding, adaptive memory, reliable task execution, and reproducible evaluation. I also explore application interfaces and middleware for agents that operate alongside people.</p>
+            <p>Research on mobile and OS agents, with a focus on app exploration, reusable UI memory, and reproducible evaluation.</p>
           </div>
         </li>
         <li class="record">
@@ -94,55 +149,57 @@
       </ul>
     </section>
 
-    <section id="publications" aria-labelledby="publications-title">
-      <h2 id="publications-title">Publications</h2>
-      <article class="paper">
-        <h3 lang="en">Modular and Multi-Path-Aware Offline Benchmarking for Mobile GUI Agents</h3>
-        <p lang="en">Youngmin Im, Byeongung Jo, Jaeyoung Wi, <strong>Seungwoo Baek</strong>, Tae Hoon Min, Joo Hyung Lee, Sangeun Oh, Insik Shin, and Sunjae Lee</p>
-        <p class="meta">ACM IUI 2027 · Accepted</p>
-        <p class="meta">32nd International Conference on Intelligent User Interfaces · Helsinki, Finland · February 8–11, 2027</p>
-        <p class="links">
-          <a href="https://arxiv.org/abs/2512.12634v1">arXiv</a>
-          <a href="https://doi.org/10.1145/3817122.3872777">DOI</a>
-        </p>
-      </article>
-    </section>
-
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Projects</h2>
       <article class="project">
-        <h3>QBudgetVQA</h3>
-        <p class="meta">2026 · Fall · Advanced Multimodal AI</p>
-        <p>Answers high-resolution visual questions with a fixed Qwen3-VL-2B model by allocating visual tokens according to the question and reasoning over the resulting observations.</p>
-        <p class="meta">HR-Bench 4K · 68.00% at 2K tokens · 71.625% at 4K tokens</p>
-        <p class="links">
-          <a href="https://github.com/SaFD-00/QBudgetVQA">Code</a>
-        </p>
+        <div class="project-details">
+          <h3>DatasetDoctor</h3>
+          <p class="meta">2026 · Fall · Advanced Generative AI</p>
+        </div>
+        <div class="project-body">
+          <p>Builds a vision-language agent and AnnotRepair-Bench to repair noisy object-detection annotations under a tool-call budget.</p>
+          <p class="meta">Course benchmark · 60 test episodes across 10 sources</p>
+          <p class="links">
+            <a href="https://github.com/SaFD-00/DatasetDoctor">Code</a>
+            <a href="https://annotrepair-bench.bsw8369.chatgpt.site">Benchmark site</a>
+            <a href="https://drive.google.com/drive/folders/1yUAQsYwvGfaRrWsIUU7eho4blo2z3im5">Benchmark data</a>
+          </p>
+        </div>
       </article>
       <article class="project">
-        <h3>TriFace</h3>
-        <p class="meta">2026 · Fall · Advanced Multimodal AI</p>
-        <p>Compares a latent VAE, latent diffusion, and latent flow matching for face generation using a shared, frozen FLUX autoencoder.</p>
-        <p class="meta">FFHQ · Best FID 32.29 with latent flow matching</p>
-        <p class="links">
-          <a href="https://github.com/SaFD-00/TriFace">Code</a>
-        </p>
+        <div class="project-details">
+          <h3>QBudgetVQA</h3>
+          <p class="meta">2026 · Fall · Advanced Multimodal AI</p>
+        </div>
+        <div class="project-body">
+          <p>Answers high-resolution visual questions with a fixed Qwen3-VL-2B model by allocating visual tokens according to the question and reasoning over the resulting observations.</p>
+          <p class="meta">HR-Bench 4K · 68.00% accuracy at 2K · 71.625% at 4K visual tokens</p>
+          <p class="links">
+            <a href="https://github.com/SaFD-00/QBudgetVQA">Code</a>
+          </p>
+        </div>
       </article>
       <article class="project">
-        <h3>DatasetDoctor</h3>
-        <p class="meta">2026 · Fall · Advanced Generative AI</p>
-        <p>Builds a vision-language agent and AnnotRepair-Bench to repair noisy object-detection annotations under a tool-call budget.</p>
-        <p class="meta">Course benchmark · 60 test episodes</p>
-        <p class="links">
-          <a href="https://github.com/SaFD-00/DatasetDoctor">Code</a>
-          <a href="https://annotrepair-bench.bsw8369.chatgpt.site">Benchmark site</a>
-          <a href="https://drive.google.com/drive/folders/1yUAQsYwvGfaRrWsIUU7eho4blo2z3im5">Benchmark data</a>
-        </p>
+        <div class="project-details">
+          <h3>TriFace</h3>
+          <p class="meta">2026 · Fall · Advanced Multimodal AI</p>
+        </div>
+        <div class="project-body">
+          <p>Compares a latent VAE, latent diffusion, and latent flow matching for face generation using a shared, frozen FLUX autoencoder.</p>
+          <p class="meta">FFHQ · Best FID 32.29 with latent flow matching</p>
+          <p class="links">
+            <a href="https://github.com/SaFD-00/TriFace">Code</a>
+          </p>
+        </div>
       </article>
       <article class="project">
-        <h3>Context-Aware PII Redaction <small>(NAVER AI RUSH)</small></h3>
-        <p class="meta">2023</p>
-        <p>Proposed a pipeline that reads text in images and video, classifies personal information, and masks what could identify someone when combined with other clues.</p>
+        <div class="project-details">
+          <h3>Context-Aware PII Redaction <small>(NAVER AI RUSH)</small></h3>
+          <p class="meta">2023</p>
+        </div>
+        <div class="project-body">
+          <p>Proposed a pipeline that reads text in images and video, classifies personal information, and masks what could identify someone when combined with other clues.</p>
+        </div>
       </article>
     </section>
 
