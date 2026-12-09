@@ -16,216 +16,162 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:image" content="https://safd-00.github.io/img/ID-photo.jpg">
   <meta name="twitter:card" content="summary">
-  <meta name="theme-color" content="#fafafc">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="./img/favicon.png" type="image/png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
   <link rel="stylesheet" href="./site.css">
   <script src="./site.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="topbar">
-    <div class="shell topbar-inner">
-      <a class="wordmark" href="./">Seungwoo Baek</a>
-      <button class="section-menu-toggle" type="button" aria-controls="section-nav" aria-expanded="false">Menu</button>
-      <nav class="section-nav" id="section-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#awards">Awards</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <nav class="language" aria-label="Language">
-        <span lang="en" aria-current="page">EN</span>
-        <a lang="ko" hreflang="ko" href="./ko/" data-language-switch>한국어</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main" tabindex="-1">
-    <header class="hero stage">
-      <div class="hero-copy">
-        <p class="eyebrow">M.S. student in Artificial Intelligence · Sungkyunkwan University</p>
+  <main id="main">
+    <header class="profile">
+      <div class="profile-top">
         <h1>Seungwoo Baek</h1>
-        <p class="hero-summary">I build agents that learn to use apps and execute tasks reliably across interfaces.</p>
-        <div class="actions">
-          <a class="action action-primary" href="mailto:bsw8369@g.skku.edu">Email</a>
-          <a class="action" href="https://www.linkedin.com/in/name-seungwoo-baek/">LinkedIn</a>
-          <a class="action" href="https://github.com/SaFD-00">GitHub</a>
-        </div>
+        <nav class="language" aria-label="Language">
+          <span lang="en" aria-current="page">EN</span>
+          <span aria-hidden="true">/</span>
+          <a lang="ko" hreflang="ko" href="./ko/" data-language-switch>한국어</a>
+        </nav>
       </div>
-      <div class="portrait-frame">
-        <img class="portrait" src="./img/ID-photo.jpg" alt="Seungwoo Baek" width="591" height="805" fetchpriority="high">
-      </div>
+      <p class="role">M.S. student in Artificial Intelligence · Sungkyunkwan University</p>
+      <p class="links" id="contact">
+        <a href="mailto:bsw8369@g.skku.edu">bsw8369@g.skku.edu</a>
+        <a href="https://www.linkedin.com/in/name-seungwoo-baek/">LinkedIn</a>
+        <a href="https://github.com/SaFD-00">GitHub</a>
+      </p>
     </header>
 
-    <section class="shell content-section" id="about" aria-labelledby="about-title">
-      <h2 class="section-title" id="about-title">About</h2>
-      <div class="about-content">
-        <div class="about">
-          <p>I'm an M.S. student in Artificial Intelligence at Sungkyunkwan University and a member of <a href="https://sites.google.com/view/fclab-skku">FCLab</a>. I study how operating-system agents can understand unfamiliar interfaces, build reusable memory through exploration, and carry that knowledge into new tasks.</p>
-          <p>I'm also interested in how people and agents can share the same apps. My research explores app interfaces that expose meaningful operations and their effects to agents while supporting reliable execution alongside human users.</p>
-        </div>
-        <ul class="pills"><li class="pill">OS Agents</li><li class="pill">Adaptive Memory</li><li class="pill">Reliable Execution</li><li class="pill">Agent Middleware</li><li class="pill">UI Understanding</li><li class="pill">Cold-Start Automation</li></ul>
-      </div>
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>I'm an M.S. student in Artificial Intelligence at Sungkyunkwan University and a member of <a href="https://sites.google.com/view/fclab-skku">FCLab</a>. I study how operating-system agents can understand unfamiliar interfaces, build reusable memory through exploration, and carry that knowledge into new tasks.</p>
+      <p>I'm also interested in how people and agents can share the same apps. My research explores app interfaces that expose meaningful operations and their effects to agents while supporting reliable execution alongside human users.</p>
+      <p class="topics">OS Agents · Adaptive Memory · Reliable Execution · Agent Middleware · UI Understanding · Cold-Start Automation</p>
     </section>
 
-    <section class="shell content-section" id="education" aria-labelledby="education-title">
-      <h2 class="section-title" id="education-title">Education</h2>
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
       <ul class="record-list">
-      <li class="record">
-        <span class="meta">2025–present</span>
-        <div>
-          <h3><a href="https://www.skku.edu/eng/index.do">Sungkyunkwan University</a></h3>
-          <p>M.S. in Artificial Intelligence</p>
-        </div>
-      </li>
-      <li class="record">
-        <span class="meta">2021–2025</span>
-        <div>
-          <h3><a href="https://en.sejong.ac.kr/eng/index.do">Sejong University</a></h3>
-          <p>B.S. in Intelligent Mechatronics Engineering</p>
-        </div>
-      </li>
-      </ul>
-    </section>
-
-    <section class="shell content-section" id="experience" aria-labelledby="experience-title">
-      <h2 class="section-title" id="experience-title">Experience</h2>
-      <ul class="record-list">
-      <li class="record">
-        <span class="meta">2025–present</span>
-        <div>
-          <h3><a href="https://sites.google.com/view/fclab-skku">FCLab</a></h3>
-          <p>Sungkyunkwan University</p>
-          <p>Research on mobile and operating-system agents, including GUI understanding, adaptive memory, reliable task execution, and reproducible evaluation. I also explore application interfaces and middleware for agents that operate alongside people.</p>
-        </div>
-      </li>
-      <li class="record">
-        <span class="meta">2022–present</span>
-        <div>
-          <h3><a href="https://outta.ai/">OUTTA</a></h3>
-          <p>AI nonprofit</p>
-          <p>Research on AI alignment and agentic AI systems. I also teach in the OUTTA AI Bootcamp and have contributed to a deep learning book.</p>
-        </div>
-      </li>
-      </ul>
-    </section>
-
-    <section class="publication-stage stage" id="publications" aria-labelledby="publications-title">
-      <div class="shell">
-        <h2 class="section-title" id="publications-title">Publications</h2>
-        <article class="paper">
-          <p class="meta">ACM IUI 2027 · Accepted</p>
-          <h3 lang="en">Modular and Multi-Path-Aware Offline Benchmarking for Mobile GUI Agents</h3>
-          <p class="authors" lang="en">Youngmin Im, Byeongung Jo, Jaeyoung Wi, <strong>Seungwoo Baek</strong>, Tae Hoon Min, Joo Hyung Lee, Sangeun Oh, Insik Shin, and Sunjae Lee</p>
-          <p class="meta">32nd International Conference on Intelligent User Interfaces · Helsinki, Finland · February 8–11, 2027</p>
-          <div class="actions">
-            <a class="action" href="https://arxiv.org/abs/2512.12634v1">arXiv</a>
-            <a class="action" href="https://doi.org/10.1145/3817122.3872777">DOI</a>
+        <li class="record">
+          <span class="meta">2025–present</span>
+          <div>
+            <h3><a href="https://www.skku.edu/eng/index.do">Sungkyunkwan University</a></h3>
+            <p>M.S. in Artificial Intelligence</p>
           </div>
-        </article>
-        <div class="paper-art" aria-hidden="true">
-          <span class="interface"><i></i><i class="interface-block"></i><i></i><i></i></span>
-          <span class="interface"><i></i><i class="interface-block"></i><i></i><i></i></span>
-          <span class="interface"><i></i><i class="interface-block"></i><i></i><i></i></span>
-        </div>
-      </div>
-    </section>
-
-    <section class="project-stage" id="projects" aria-labelledby="projects-title">
-      <h2 class="section-title" id="projects-title">Projects</h2>
-      <div class="projects">
-      <article class="project">
-        <p class="meta">2026 · Fall · Advanced Multimodal AI</p>
-        <h3>QBudgetVQA</h3>
-        <p>Answers high-resolution visual questions with a fixed Qwen3-VL-2B model by allocating visual tokens according to the question and reasoning over the resulting observations.</p>
-        <p class="project-result">HR-Bench 4K · 68.00% at 2K tokens · 71.625% at 4K tokens</p>
-        <div class="actions">
-          <a class="action" href="https://github.com/SaFD-00/QBudgetVQA">Code</a>
-        </div>
-        <div class="project-art"><img src="./img/qbudgetvqa-example.png" alt="HR-Bench example comparing a global baseline with QBudgetVQA" width="1000" height="392" loading="lazy" decoding="async"></div>
-      </article>
-      <article class="project">
-        <p class="meta">2026 · Fall · Advanced Multimodal AI</p>
-        <h3>TriFace</h3>
-        <p>Compares a latent VAE, latent diffusion, and latent flow matching for face generation using a shared, frozen FLUX autoencoder.</p>
-        <p class="project-result">FFHQ · Best FID 32.29 with latent flow matching</p>
-        <div class="actions">
-          <a class="action" href="https://github.com/SaFD-00/TriFace">Code</a>
-        </div>
-        <div class="project-art"><img src="./img/triface-samples.jpg" alt="Face samples from the latent VAE, diffusion and flow matching models" width="870" height="540" loading="lazy" decoding="async"></div>
-      </article>
-      <article class="project">
-        <p class="meta">2026 · Fall · Advanced Generative AI</p>
-        <h3>DatasetDoctor</h3>
-        <p>Builds a vision-language agent and AnnotRepair-Bench to repair noisy object-detection annotations under a tool-call budget.</p>
-        <p class="project-result">Course benchmark · 60 test episodes</p>
-        <div class="actions">
-          <a class="action" href="https://github.com/SaFD-00/DatasetDoctor">Code</a>
-          <a class="action" href="https://annotrepair-bench.bsw8369.chatgpt.site">Benchmark site</a>
-          <a class="action" href="https://drive.google.com/drive/folders/1yUAQsYwvGfaRrWsIUU7eho4blo2z3im5">Benchmark data</a>
-        </div>
-        <div class="project-art" aria-hidden="true"><div class="project-art-board"><i class="object-box"></i><i class="object-box"></i><i class="object-box"></i></div></div>
-      </article>
-      <article class="project">
-        <p class="meta">2023</p>
-        <h3>Context-Aware PII Redaction <small>(NAVER AI RUSH)</small></h3>
-        <p>Proposed a pipeline that reads text in images and video, classifies personal information, and masks what could identify someone when combined with other clues.</p>
-        <div class="project-art" aria-hidden="true"><div class="project-art-sheet"><i></i><i></i><i></i><i></i><i></i></div></div>
-      </article>
-      </div>
-    </section>
-
-    <section class="shell content-section" id="awards" aria-labelledby="awards-title">
-      <h2 class="section-title" id="awards-title">Awards</h2>
-      <ul class="record-list">
-      <li class="record">
-        <span class="meta">2025.11</span>
-        <div>
-          <h3>1st Prize · AI Champion (AutoPhone)</h3>
-          <p>MSIT Minister’s Award · <a href="https://skb.skku.edu/eng_swuniv/news.do?articleNo=209221&amp;mode=view">University news</a></p>
-        </div>
-      </li>
-      <li class="record">
-        <span class="meta">2024.12</span>
-        <div>
-          <h3>3rd Prize · Sejong AI Challenge</h3>
-        </div>
-      </li>
-      <li class="record">
-        <span class="meta">2023.06</span>
-        <div>
-          <h3>4th Prize · INISW Academy Performance Presentations</h3>
-        </div>
-      </li>
-      <li class="record">
-        <span class="meta">2023.05</span>
-        <div>
-          <h3>1st Prize · The Korea Economic Daily AI Idea Contest</h3>
-        </div>
-      </li>
+        </li>
+        <li class="record">
+          <span class="meta">2021–2025</span>
+          <div>
+            <h3><a href="https://en.sejong.ac.kr/eng/index.do">Sejong University</a></h3>
+            <p>B.S. in Intelligent Mechatronics Engineering</p>
+          </div>
+        </li>
       </ul>
     </section>
 
-    <section class="contact-stage stage" id="contact" aria-labelledby="contact-title">
-      <h2 class="section-title" id="contact-title">Contact</h2>
-      <div class="contact">
-        <p>For research collaboration or questions about my work, reach me by email or LinkedIn.</p>
-        <div class="actions">
-          <a class="action action-primary" href="mailto:bsw8369@g.skku.edu">Email</a>
-          <a class="action" href="https://www.linkedin.com/in/name-seungwoo-baek/">LinkedIn</a>
+    <section id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <ul class="record-list">
+        <li class="record">
+          <span class="meta">2025–present</span>
+          <div>
+            <h3><a href="https://sites.google.com/view/fclab-skku">FCLab</a></h3>
+            <p>Sungkyunkwan University</p>
+            <p>Research on mobile and operating-system agents, including GUI understanding, adaptive memory, reliable task execution, and reproducible evaluation. I also explore application interfaces and middleware for agents that operate alongside people.</p>
+          </div>
+        </li>
+        <li class="record">
+          <span class="meta">2022–present</span>
+          <div>
+            <h3><a href="https://outta.ai/">OUTTA</a></h3>
+            <p>AI nonprofit</p>
+            <p>Research on AI alignment and agentic AI systems. I also teach in the OUTTA AI Bootcamp and have contributed to a deep learning book.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
 
-        </div>
-      </div>
+    <section id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <article class="paper">
+        <h3 lang="en">Modular and Multi-Path-Aware Offline Benchmarking for Mobile GUI Agents</h3>
+        <p lang="en">Youngmin Im, Byeongung Jo, Jaeyoung Wi, <strong>Seungwoo Baek</strong>, Tae Hoon Min, Joo Hyung Lee, Sangeun Oh, Insik Shin, and Sunjae Lee</p>
+        <p class="meta">ACM IUI 2027 · Accepted</p>
+        <p class="meta">32nd International Conference on Intelligent User Interfaces · Helsinki, Finland · February 8–11, 2027</p>
+        <p class="links">
+          <a href="https://arxiv.org/abs/2512.12634v1">arXiv</a>
+          <a href="https://doi.org/10.1145/3817122.3872777">DOI</a>
+        </p>
+      </article>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <article class="project">
+        <h3>QBudgetVQA</h3>
+        <p class="meta">2026 · Fall · Advanced Multimodal AI</p>
+        <p>Answers high-resolution visual questions with a fixed Qwen3-VL-2B model by allocating visual tokens according to the question and reasoning over the resulting observations.</p>
+        <p class="meta">HR-Bench 4K · 68.00% at 2K tokens · 71.625% at 4K tokens</p>
+        <p class="links">
+          <a href="https://github.com/SaFD-00/QBudgetVQA">Code</a>
+        </p>
+      </article>
+      <article class="project">
+        <h3>TriFace</h3>
+        <p class="meta">2026 · Fall · Advanced Multimodal AI</p>
+        <p>Compares a latent VAE, latent diffusion, and latent flow matching for face generation using a shared, frozen FLUX autoencoder.</p>
+        <p class="meta">FFHQ · Best FID 32.29 with latent flow matching</p>
+        <p class="links">
+          <a href="https://github.com/SaFD-00/TriFace">Code</a>
+        </p>
+      </article>
+      <article class="project">
+        <h3>DatasetDoctor</h3>
+        <p class="meta">2026 · Fall · Advanced Generative AI</p>
+        <p>Builds a vision-language agent and AnnotRepair-Bench to repair noisy object-detection annotations under a tool-call budget.</p>
+        <p class="meta">Course benchmark · 60 test episodes</p>
+        <p class="links">
+          <a href="https://github.com/SaFD-00/DatasetDoctor">Code</a>
+          <a href="https://annotrepair-bench.bsw8369.chatgpt.site">Benchmark site</a>
+          <a href="https://drive.google.com/drive/folders/1yUAQsYwvGfaRrWsIUU7eho4blo2z3im5">Benchmark data</a>
+        </p>
+      </article>
+      <article class="project">
+        <h3>Context-Aware PII Redaction <small>(NAVER AI RUSH)</small></h3>
+        <p class="meta">2023</p>
+        <p>Proposed a pipeline that reads text in images and video, classifies personal information, and masks what could identify someone when combined with other clues.</p>
+      </article>
+    </section>
+
+    <section id="awards" aria-labelledby="awards-title">
+      <h2 id="awards-title">Awards</h2>
+      <ul class="record-list">
+        <li class="record">
+          <span class="meta">2025.11</span>
+          <div>
+            <h3>1st Prize · AI Champion (AutoPhone)</h3>
+            <p>MSIT Minister’s Award · <a href="https://skb.skku.edu/eng_swuniv/news.do?articleNo=209221&amp;mode=view">University news</a></p>
+          </div>
+        </li>
+        <li class="record">
+          <span class="meta">2024.12</span>
+          <div>
+            <h3>3rd Prize · Sejong AI Challenge</h3>
+          </div>
+        </li>
+        <li class="record">
+          <span class="meta">2023.06</span>
+          <div>
+            <h3>4th Prize · INISW Academy Performance Presentations</h3>
+          </div>
+        </li>
+        <li class="record">
+          <span class="meta">2023.05</span>
+          <div>
+            <h3>1st Prize · The Korea Economic Daily AI Idea Contest</h3>
+          </div>
+        </li>
+      </ul>
     </section>
   </main>
-
-  <footer><div class="shell">© Seungwoo Baek</div></footer>
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Person","name":"Seungwoo Baek","alternateName":"백승우","url":"https://safd-00.github.io/","image":"https://safd-00.github.io/img/ID-photo.jpg","affiliation":{"@type":"CollegeOrUniversity","name":"Sungkyunkwan University"},"sameAs":["https://github.com/SaFD-00","https://www.linkedin.com/in/name-seungwoo-baek/"]}
   </script>
