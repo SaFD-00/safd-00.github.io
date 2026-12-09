@@ -190,10 +190,6 @@ h3 { font-size: 1.05rem; font-weight: 670; }
 .record + .record { margin-top: .95rem; }
 .record h3 + p, .record p + p { margin-top: .18rem; }
 
-.project + .project { margin-top: 1.2rem; }
-.project-body { margin-top: .3rem; }
-.project-details .meta { margin-top: .25rem; }
-
 .links {
   display: flex;
   flex-wrap: wrap;
@@ -290,9 +286,7 @@ section .links { margin-top: .35rem; }
   .research-list h3::after { content: " · "; font-weight: 400; }
   .research-list p, .meta, .links { font-size: inherit; }
   .record { grid-template-columns: 79pt minmax(0, 1fr); }
-  .project { display: grid; gap: .25rem 1rem; grid-template-columns: 127pt minmax(0, 1fr); }
-  .record + .record, .project + .project, .paper + .paper { margin-top: 6pt; }
-  .project-body { margin-top: 0; }
-  .record, .project, .paper, .research-list li { break-inside: avoid; }
+  .record + .record, .paper + .paper { margin-top: 6pt; }
+  .record, .paper, .research-list li { break-inside: avoid; }
   .paper h3 + p, .paper .paper-summary, section .links { margin-top: 2pt; }
 }
